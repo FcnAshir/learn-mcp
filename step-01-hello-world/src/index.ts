@@ -4,7 +4,7 @@ import { z } from "zod";
 
 const handler = createMcpHandler((env) => {
   const server = new McpServer({
-    name: "learn-mcp-final",
+    name: "learn-mcp",
     version: "0.0.1",
   });
 
