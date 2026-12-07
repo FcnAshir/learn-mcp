@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^1.8.0",
+    "@modelcontextprotocol/server": "*",
     "agents": "^0.0.82"
   },
   "devDependencies": {
