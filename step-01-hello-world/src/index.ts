@@ -1,10 +1,10 @@
-import { createMcpHandler } from "agents/mcp/server";
+import { createMcpHandler } from "agents/mcp";
 import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 
 const handler = createMcpHandler((env) => {
   const server = new McpServer({
-    name: "learn-mcp-step-01",
+    name: "learn-mcp-final",
     version: "0.0.1",
   });
 
