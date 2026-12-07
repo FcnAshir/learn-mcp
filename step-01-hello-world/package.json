@@ -1,11 +1,11 @@
 {
-  "name": "learn-mcp-step-01",
+  "name": "learn-mcp-final",
   "version": "0.0.1",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy src/index.ts --name learn-mcp-step-01",
+    "deploy": "npx wrangler deploy",
     "typecheck": "wrangler types && tsc --noEmit",
     "test": "vitest run"
   },
