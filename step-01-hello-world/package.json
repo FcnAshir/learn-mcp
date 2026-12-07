@@ -1,5 +1,5 @@
 {
-  "name": "learn-mcp-final",
+  "name": "learn-mcp",
   "version": "0.0.1",
   "private": true,
   "type": "module",
@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/server": "*",
-    "agents": "^0.0.82"
+    "agents": "*"
   },
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.5.0",
